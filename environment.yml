@@ -1,0 +1,22 @@
+name: im2c-modeling
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - sympy
+  - networkx
+  - statsmodels
+  - pip
+  - pip:
+    - optuna
+
